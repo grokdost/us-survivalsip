@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-survivalsip.onrender.com/sitemap.xml
