@@ -1,0 +1,29 @@
+{
+  "file": "/workspace/render-batch-5/sites/us-survivalsip/index.html",
+  "title": "Survival Sip® | USA Website",
+  "wordCount": 2082,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "missingFullStopCount": 1,
+  "missingFullStop": [
+    "<p>: ...Regular Price: $97.12/Each"
+  ],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 4.23,
+  "maxOverlapSibling": "survivalsip",
+  "identicalSents": 6,
+  "identicalSamples": [
+    "eng-survivalsip: advertising disclosure we may earn a commission when you buy through links on th",
+    "usa-survivalsip: advertising disclosure we may earn a commission when you buy through links on th",
+    "survivalsip: what happens after i click the survival sip buy now button"
+  ]
+}
